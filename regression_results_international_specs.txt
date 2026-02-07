@@ -1,0 +1,200 @@
+==========================================================================================
+Model A: Pooled OLS + Year FE (+ Industry FE)  [baseline in many papers]
+------------------------------------------------------------------------------------------
+                          PooledOLS Estimation Summary                          
+================================================================================
+Dep. Variable:                Foreign   R-squared:                        0.4574
+Estimator:                  PooledOLS   R-squared (Between):              0.4122
+No. Observations:                1900   R-squared (Within):               0.0345
+Date:                Tue, Jan 27 2026   R-squared (Overall):              0.4574
+Time:                        04:35:03   Log-likelihood                   -7634.4
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      113.52
+Entities:                         436   P-value                           0.0000
+Avg Obs:                       4.3578   Distribution:                 F(14,1885)
+Min Obs:                       1.0000                                           
+Max Obs:                       9.0000   F-statistic (robust):             19.965
+                                        P-value                           0.0000
+Time periods:                       9   Distribution:                 F(14,1885)
+Avg Obs:                       211.11                                           
+Min Obs:                       121.00                                           
+Max Obs:                       436.00                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const         -105.23     10.658    -9.8738     0.0000     -126.13     -84.329
+ESG_total      0.0130     0.0904     0.1436     0.8858     -0.1643      0.1903
+Size           7.1214     0.6532     10.902     0.0000      5.8402      8.4026
+ROA            0.2570     0.0841     3.0568     0.0023      0.0921      0.4219
+Lev            0.0284     0.0515     0.5525     0.5807     -0.0725      0.1294
+Growth        -0.0281     0.0177    -1.5857     0.1130     -0.0628      0.0066
+TobinsQ        4.6632     0.8434     5.5287     0.0000      3.0090      6.3173
+year_2017      1.4131     0.6698     2.1097     0.0350      0.0995      2.7267
+year_2018      1.6999     0.9758     1.7420     0.0817     -0.2140      3.6137
+year_2019     -0.6086     1.0793    -0.5639     0.5729     -2.7254      1.5082
+year_2020     -3.2896     1.1180    -2.9423     0.0033     -5.4823     -1.0969
+year_2021     -7.2516     1.2598    -5.7562     0.0000     -9.7223     -4.7809
+year_2022     -6.6884     1.2585    -5.3145     0.0000     -9.1566     -4.2202
+year_2023     -7.5878     1.2826    -5.9160     0.0000     -10.103     -5.0724
+year_2024     -6.6730     1.1771    -5.6689     0.0000     -8.9816     -4.3644
+==============================================================================
+
+
+==========================================================================================
+Model B: Fama-MacBeth (cross-sectional each year, average coefficients)
+------------------------------------------------------------------------------------------
+                             FamaMacBeth Estimation Summary                            
+=======================================================================================
+Dep. Variable:                       Foreign   R-squared:                        0.4093
+Estimator:                       FamaMacBeth   R-squared (Between):              0.3891
+No. Observations:                       1900   R-squared (Within):              -0.4841
+Date:                       Tue, Jan 27 2026   R-squared (Overall):              0.4093
+Time:                               04:35:03   Log-likelihood                   -7715.2
+Cov. Estimator:    Fama-MacBeth Standard Cov                                           
+                                               F-statistic:                      218.64
+Entities:                                436   P-value                           0.0000
+Avg Obs:                              4.3578   Distribution:                  F(6,1893)
+Min Obs:                              1.0000                                           
+Max Obs:                              9.0000   F-statistic (robust):             3439.6
+                                               P-value                           0.0000
+Time periods:                              9   Distribution:                  F(6,1893)
+Avg Obs:                              211.11                                           
+Min Obs:                              121.00                                           
+Max Obs:                              436.00                                           
+                                                                                       
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const         -120.25     6.0214    -19.970     0.0000     -132.06     -108.44
+ESG_total      0.1087     0.0558     1.9490     0.0514     -0.0007      0.2181
+Size           7.3441     0.2026     36.251     0.0000      6.9468      7.7415
+ROA            0.2403     0.0470     5.1134     0.0000      0.1481      0.3325
+Lev            0.0576     0.0223     2.5893     0.0097      0.0140      0.1013
+Growth        -0.0218     0.0120    -1.8160     0.0695     -0.0454      0.0017
+TobinsQ        5.4181     0.5065     10.697     0.0000      4.4248      6.4114
+==============================================================================
+
+
+==========================================================================================
+Model C: BetweenOLS (between-firm differences; often shows positive preference)
+------------------------------------------------------------------------------------------
+                         BetweenOLS Estimation Summary                          
+================================================================================
+Dep. Variable:                Foreign   R-squared:                        0.4190
+Estimator:                 BetweenOLS   R-squared (Between):              0.4190
+No. Observations:                 436   R-squared (Within):              -0.2484
+Date:                Tue, Jan 27 2026   R-squared (Overall):              0.4173
+Time:                        04:35:03   Log-likelihood                   -1726.8
+Cov. Estimator:            Unadjusted                                           
+                                        F-statistic:                      51.574
+Entities:                         436   P-value                           0.0000
+Avg Obs:                       4.3578   Distribution:                   F(6,429)
+Min Obs:                       1.0000                                           
+Max Obs:                       9.0000   F-statistic (robust):             51.574
+                                        P-value                           0.0000
+Time periods:                       9   Distribution:                   F(6,429)
+Avg Obs:                       211.11                                           
+Min Obs:                       121.00                                           
+Max Obs:                       436.00                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+const         -108.62     7.7546    -14.008     0.0000     -123.87     -93.382
+ESG_total     -0.0262     0.0964    -0.2721     0.7857     -0.2157      0.1632
+Size           7.5177     0.5934     12.669     0.0000      6.3514      8.6841
+ROA            0.1908     0.1150     1.6586     0.0979     -0.0353      0.4168
+Lev           -0.0521     0.0413    -1.2630     0.2073     -0.1332      0.0290
+Growth         0.0151     0.0391     0.3857     0.6999     -0.0617      0.0919
+TobinsQ        3.2523     0.7181     4.5290     0.0000      1.8408      4.6637
+==============================================================================
+
+
+==========================================================================================
+Model D: Two-way FE (firm+year) + ESG_L1  [more credible identification]
+------------------------------------------------------------------------------------------
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                Foreign   R-squared:                        0.0711
+Estimator:                   PanelOLS   R-squared (Between):              0.2809
+No. Observations:                1464   R-squared (Within):              -0.0572
+Date:                Tue, Jan 27 2026   R-squared (Overall):              0.2798
+Time:                        04:35:03   Log-likelihood                   -4151.5
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      14.772
+Entities:                         434   P-value                           0.0000
+Avg Obs:                       3.3733   Distribution:                  F(6,1158)
+Min Obs:                       0.0000                                           
+Max Obs:                       8.0000   F-statistic (robust):             3.0162
+                                        P-value                           0.0063
+Time periods:                       9   Distribution:                  F(6,1158)
+Avg Obs:                       162.67                                           
+Min Obs:                       0.0000                                           
+Max Obs:                       293.00                                           
+                                                                                
+                              Parameter Estimates                               
+================================================================================
+              Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+--------------------------------------------------------------------------------
+const           -36.114     25.722    -1.4040     0.1606     -86.581      14.353
+ESG_total_L1     0.0020     0.0661     0.0310     0.9753     -0.1276      0.1316
+Size             3.1453     1.5788     1.9923     0.0466      0.0478      6.2429
+ROA              0.0932     0.0416     2.2410     0.0252      0.0116      0.1748
+Lev              0.0178     0.0460     0.3874     0.6985     -0.0725      0.1081
+Growth           0.0025     0.0101     0.2483     0.8039     -0.0173      0.0223
+TobinsQ          1.8046     0.7462     2.4183     0.0157      0.3405      3.2687
+================================================================================
+
+F-test for Poolability: 40.255
+P-value: 0.0000
+Distribution: F(299,1158)
+
+Included effects: Entity, Time
+
+
+==========================================================================================
+Model E: Two-way FE + lag ESG + centered interaction (H2 style)
+------------------------------------------------------------------------------------------
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                Foreign   R-squared:                        0.0825
+Estimator:                   PanelOLS   R-squared (Between):              0.2673
+No. Observations:                1464   R-squared (Within):              -0.0182
+Date:                Tue, Jan 27 2026   R-squared (Overall):              0.2600
+Time:                        04:35:04   Log-likelihood                   -4142.5
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                      14.854
+Entities:                         434   P-value                           0.0000
+Avg Obs:                       3.3733   Distribution:                  F(7,1157)
+Min Obs:                       0.0000                                           
+Max Obs:                       8.0000   F-statistic (robust):             4.7397
+                                        P-value                           0.0000
+Time periods:                       9   Distribution:                  F(7,1157)
+Avg Obs:                       162.67                                           
+Min Obs:                       0.0000                                           
+Max Obs:                       293.00                                           
+                                                                                
+                                  Parameter Estimates                                  
+=======================================================================================
+                     Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+---------------------------------------------------------------------------------------
+const                   14.764     4.2725     3.4555     0.0006      6.3809      23.146
+ESG_total_L1            0.0401     0.0609     0.6575     0.5110     -0.0795      0.1596
+Size_c                  8.3544     2.4118     3.4640     0.0006      3.6224      13.086
+ESGtotal_L1_x_Sizec    -0.0850     0.0370    -2.2981     0.0217     -0.1576     -0.0124
+ROA                     0.0963     0.0408     2.3623     0.0183      0.0163      0.1762
+Lev                     0.0216     0.0456     0.4732     0.6362     -0.0679      0.1111
+Growth                  0.0035     0.0099     0.3513     0.7255     -0.0160      0.0229
+TobinsQ                 1.7382     0.7540     2.3054     0.0213      0.2589      3.2175
+=======================================================================================
+
+F-test for Poolability: 40.605
+P-value: 0.0000
+Distribution: F(299,1157)
+
+Included effects: Entity, Time
+
